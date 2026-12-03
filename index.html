@@ -285,7 +285,7 @@ img { max-width: 100%; display: block; }
 .ex-join [data-email-wrap][hidden] { display: none; }
 .ex-join .ex-join__err:empty { display: none; }
 .join-done { display: none; }
-.ex-join.is-done > :not(.join-done) { display: none; }
+.ex-join.is-done > :not(.join-done) { display: none !important; }
 .ex-join.is-done .join-done { display: grid; gap: 12px; }
 .join-done .ex-thread { gap: 8px; }
 .join-done .ex-bubble { max-width: 100%; }
@@ -492,15 +492,15 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; }
         </div>
       </div>
     </div>
-    <div class="pings" aria-label="Example texts from Exit163">
+    <div class="pings" aria-label="Example texts from Exit 163">
       <div class="ex-ping">
         <div class="ex-ping__icon"><svg class="ex-glyph" viewBox="0 0 64 64" aria-hidden="true"><rect class="g-tile" width="64" height="64" rx="16"/><g class="g-lane" fill="none" stroke-width="6" stroke-linecap="round"><path d="M24 54V10"/><path d="M24 44c0-12 18-10 18-22"/></g><circle class="g-dot" cx="42" cy="12" r="5"/></svg></div>
-        <div><div class="ex-ping__head"><b>Exit163</b><span>Fri 4:12 PM</span></div>
+        <div><div class="ex-ping__head"><b>Exit 163</b><span>Fri 4:12 PM</span></div>
         <p class="ex-ping__body">Weekend's looking good in Teaneck. Three things worth leaving the couch for. Want them?</p></div>
       </div>
       <div class="ex-ping ex-ping--custom">
         <div class="ex-ping__icon"><svg class="ex-glyph" viewBox="0 0 64 64" aria-hidden="true"><rect class="g-tile" width="64" height="64" rx="16"/><g class="g-lane" fill="none" stroke-width="6" stroke-linecap="round"><path d="M24 54V10"/><path d="M24 44c0-12 18-10 18-22"/></g><circle class="g-dot" cx="42" cy="12" r="5"/></svg></div>
-        <div><div class="ex-ping__head"><b>Exit163</b><span>Tue 9:02 AM</span></div>
+        <div><div class="ex-ping__head"><b>Exit 163</b><span>Tue 9:02 AM</span></div>
         <p class="ex-ping__body">Devils are home tonight at 7. Want the usual spots?</p></div>
       </div>
     </div>

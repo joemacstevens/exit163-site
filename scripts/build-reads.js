@@ -200,7 +200,7 @@ ${form('end', 'Get the weekend list every Friday', 'One email, 7am Friday: what�
   <div class="wrap read foot">
     ${WORDMARK}
     <nav aria-label="Footer"><a href="/claim">For businesses</a><a href="/#mcp">Your own AI</a><a href="/holidays">Holiday tracker</a><a href="https://www.instagram.com/exit.163/" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a></nav>
-    <p>&copy; 2026 Exit163 · Made in Bergen County, for people who'd rather be out than scrolling.</p>
+    <p>&copy; 2026 Exit 163 · Made in Bergen County, for people who'd rather be out than scrolling.</p>
   </div>
 </footer>
 <script src="/read.js"></script>
