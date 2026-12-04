@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test test/search.test.js test/conversation.test.js test/agent.test.js test/import.test.js"
+    "test": "node --test test/search.test.js test/conversation.test.js test/agent.test.js test/import.test.js test/consent.test.js"
   },
   "keywords": [],
   "author": "",
@@ -17,5 +17,9 @@
     "@anthropic-ai/sdk": "^1.6.0",
     "@supabase/supabase-js": "^2.119.0",
     "@vercel/functions": "^3.11.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "playwright": "^1.65.1"
   }
 }
